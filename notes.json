@@ -63,6 +63,20 @@
   ],
   "notes": [
     {
+      "id": "mx5piqt2zkd7ml",
+      "title": "",
+      "block": "unsorted",
+      "pinned": false,
+      "updatedAt": "2026-12-02T05:50:23.030Z",
+      "sections": [
+        {
+          "id": "mx5piqt28azb6u",
+          "title": "Основное",
+          "content": ""
+        }
+      ]
+    },
+    {
       "id": "mx5pd5q20ijsbj",
       "title": "Отображается некорректный статус заказа",
       "block": "unsorted",

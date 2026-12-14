@@ -67,6 +67,20 @@
   ],
   "notes": [
     {
+      "id": "mxn7hy3ztd6uth",
+      "title": "",
+      "block": "unsorted",
+      "pinned": false,
+      "updatedAt": "2026-12-14T11:45:43.919Z",
+      "sections": [
+        {
+          "id": "mxn7hy3z7r1ye1",
+          "title": "Основное",
+          "content": ""
+        }
+      ]
+    },
+    {
       "id": "mxmw9fi6211gb5",
       "title": "кл просит поменять реквизиты возврата (заблочили или потерял карту)",
       "block": "unsorted",
@@ -98,8 +112,8 @@
       "id": "mxm16rkiuqclr5",
       "title": "зз хуй знает где",
       "block": "unsorted",
-      "pinned": true,
-      "updatedAt": "2026-12-14T10:13:12.008Z",
+      "pinned": false,
+      "updatedAt": "2026-12-13T16:01:26.174Z",
       "sections": [
         {
           "id": "mxm16rki8dl1yw",
